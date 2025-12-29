@@ -54,8 +54,9 @@ export default defineConfig(async ({ command, mode }) => {
     },
     // Add server configuration for development
     server: {
-      port: 3000,
+      port: 5000,
       host: true,
+      allowedHosts: true,
     },
     // Ensure proper handling of environment variables
     define: {
